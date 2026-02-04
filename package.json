@@ -2,7 +2,7 @@
   "name": "parcel-project-template",
   "version": "2.0.0",
   "description": "",
-  "homepage": "https://R0nde1.github.io/Codetails",
+  "homepage": "https://github.com/artemivanichenko/CodeTailsTeams",
   "scripts": {
     "start": "parcel src/*.html",
     "build": "parcel build src/*.html --public-url ./"
@@ -21,10 +21,9 @@
     "modern-normalize": "^1.1.0"
   },
   "devDependencies": {
-    "@parcel/transformer-inline-string": "^2.8.3",
-    "@parcel/transformer-sass": "^2.8.3",
-    "@parcel/transformer-webmanifest": "^2.8.3",
-    "parcel": "^2.8.3",
+    "@parcel/transformer-inline-string": "^2.16.4",
+    "@parcel/transformer-sass": "^2.16.0",
+    "parcel": "^2.16.0",
     "parcel-reporter-clean-dist": "^1.0.4",
     "posthtml-include": "^1.7.4"
   },
